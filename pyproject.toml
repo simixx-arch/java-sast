@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "java-sast"
+version = "0.1.0"
+description = "Hybrid Java SAST Tool (Semgrep + SpotBugs)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Internal Security Team" }
+]
+dependencies = [
+  "semgrep>=1.50.0"
+]
+
+[project.scripts]
+java-sast = "java_sast.cli:main"

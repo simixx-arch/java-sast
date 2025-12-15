@@ -1,0 +1,17 @@
+rules:
+  - id: java-auth-bypass
+    languages: [java]
+    severity: ERROR
+    message: Authentication check missing or bypassed
+    patterns:
+      - pattern: |
+          if ($COND) {
+            $SENSITIVE_CALL;
+          }
+      - pattern-not-inside: |
+          if ($AUTH_CHECK) {
+            ...
+          }
+    metadata:
+      category: security
+      confidence: medium

@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: java-sast
+Version: 0.1.0
+Summary: Hybrid Java SAST Tool (Semgrep + SpotBugs)
+Author: Internal Security Team
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: semgrep>=1.50.0

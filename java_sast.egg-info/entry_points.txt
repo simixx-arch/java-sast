@@ -1,0 +1,2 @@
+[console_scripts]
+java-sast = java_sast.cli:main

@@ -1,0 +1,7 @@
+rules:
+  - id: java-sql-injection
+    languages: [java]
+    severity: ERROR
+    message: Possible SQL Injection via string concatenation
+    pattern: |
+      $STMT.executeQuery($QUERY)

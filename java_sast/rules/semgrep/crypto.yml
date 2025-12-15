@@ -1,0 +1,13 @@
+rules:
+  - id: java-hardcoded-secret
+    languages: [java]
+    severity: ERROR
+    message: Hardcoded secret detected
+    pattern-either:
+      - pattern: |
+          String $X = "AIza$SECRET";
+      - pattern: |
+          String $X = "sk_live_$SECRET";
+    metadata:
+      category: secrets
+      confidence: high
